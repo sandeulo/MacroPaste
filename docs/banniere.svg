@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#16171D"/>
+      <stop offset="0.55" stop-color="#1E1B3A"/>
+      <stop offset="1" stop-color="#2A1F5C"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7C6CFF"/>
+      <stop offset="1" stop-color="#4FC3F7"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.35" r="0.5">
+      <stop offset="0" stop-color="#7C6CFF" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#7C6CFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="340" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="28" fill="url(#glow)"/>
+
+  <!-- icône -->
+  <g transform="translate(90,92)">
+    <rect width="156" height="156" rx="38" fill="url(#acc)"/>
+    <path d="M52 34 L52 120 L74 100 L90 134 L106 127 L90 94 L120 94 Z" fill="#FFFFFF"/>
+    <path d="M118 30 L104 62 L116 62 L108 88 L132 52 L119 52 L128 30 Z" fill="#F7D14F"/>
+  </g>
+
+  <!-- texte -->
+  <text x="290" y="160" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="76" font-weight="700" fill="#ECEDF4">MacroPaste</text>
+  <text x="293" y="208" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="27" fill="#B9BDD0">Macros souris &amp; clavier, simples et légères</text>
+
+  <!-- étiquettes -->
+  <g font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="19" font-weight="600">
+    <rect x="293" y="238" width="156" height="40" rx="20" fill="#7C6CFF" fill-opacity="0.22" stroke="#7C6CFF" stroke-opacity="0.6"/>
+    <text x="371" y="264" text-anchor="middle" fill="#C9C2FF">Souris 4 / 5</text>
+    <rect x="461" y="238" width="128" height="40" rx="20" fill="#4FC3F7" fill-opacity="0.18" stroke="#4FC3F7" stroke-opacity="0.6"/>
+    <text x="525" y="264" text-anchor="middle" fill="#A8E3FB">Raccourcis</text>
+    <rect x="601" y="238" width="118" height="40" rx="20" fill="#3DDC97" fill-opacity="0.16" stroke="#3DDC97" stroke-opacity="0.6"/>
+    <text x="660" y="264" text-anchor="middle" fill="#9FF0C9">Auto-clic</text>
+    <rect x="731" y="238" width="128" height="40" rx="20" fill="#FFB84D" fill-opacity="0.16" stroke="#FFB84D" stroke-opacity="0.6"/>
+    <text x="795" y="264" text-anchor="middle" fill="#FFD9A0">Pas à pas</text>
+  </g>
+
+  <!-- curseurs décoratifs -->
+  <g opacity="0.9">
+    <circle cx="1010" cy="110" r="22" fill="#7C6CFF"/>
+    <text x="1010" y="117" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#fff">1</text>
+    <circle cx="1090" cy="190" r="22" fill="#7C6CFF"/>
+    <text x="1090" y="197" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#fff">2</text>
+    <circle cx="990" cy="250" r="22" fill="#4FC3F7"/>
+    <text x="990" y="257" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#fff">3</text>
+    <path d="M1010 132 Q1060 150 1072 172" stroke="#7C6CFF" stroke-width="3" stroke-dasharray="6 7" fill="none"/>
+    <path d="M1074 208 Q1040 240 1012 246" stroke="#4FC3F7" stroke-width="3" stroke-dasharray="6 7" fill="none"/>
+  </g>
+</svg>
